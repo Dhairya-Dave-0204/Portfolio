@@ -29,13 +29,13 @@ export default function Navbar({ onOpenPalette }) {
         </nav>
         <div className="flex">
           <button
-            className="p-3"
+            className="p-3 cursor-pointer"
             aria-label="Command palette (Ctrl or Cmd K)"
             onClick={onOpenPalette}
           >
             <Search size={18} />
           </button>
-          <button className="p-3" aria-label="Toggle theme" onClick={toggleTheme}>
+          <button className="p-3 cursor-pointer" aria-label="Toggle theme" onClick={toggleTheme}>
             <Moon size={18} />
           </button>
           <button

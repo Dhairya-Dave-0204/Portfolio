@@ -22,8 +22,28 @@ export const intro =
   "Not everything I create starts with a code editor. Away from the screen, you'll often find me capturing everyday moments, exploring new places, trekking or volunteering. These experiences give me a different perspective on how I observe, explore and create.";
 export const philosophy = "Observe. Explore. Build.";
 export const photoSlots = [
-  { label: "Street", className: "col-span-3 h-64" },
-  { label: "Landscape", className: "col-span-2 h-48 mt-16" },
-  { label: "Trekking", className: "col-span-2 h-40" },
-  { label: "Volunteering", className: "col-span-3 h-52" },
+  {
+    label: "Street",
+    title: "Everyday frames",
+    caption: "Finding stories in ordinary moments.",
+    className: "col-span-3 h-64",
+  },
+  {
+    label: "Landscape",
+    title: "Changing perspectives",
+    caption: "Exploring places beyond the familiar.",
+    className: "col-span-2 h-48 mt-16",
+  },
+  {
+    label: "Trekking",
+    title: "Beyond the usual routes",
+    caption: "Discovering what lies beyond the next turn.",
+    className: "col-span-2 h-40",
+  },
+  {
+    label: "Volunteering",
+    title: "Giving back",
+    caption: "Learning through people, community and service.",
+    className: "col-span-3 h-52",
+  },
 ];
