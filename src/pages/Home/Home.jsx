@@ -1,24 +1,24 @@
-import React, { useEffect } from "react";
-import { Hero, ProjectBento, SkillCards, ContactForm, ShortAbout } from "../../components/component_index";
+import Section from '@/components/common/Section'
+import BeyondCode from '@/components/personal/BeyondCode'
+import Hero from './components/Hero'
+import AboutPreview from './components/AboutPreview'
+import FeaturedProjects from './components/FeaturedProjects'
+import ExperiencePreview from './components/ExperiencePreview'
+import DisciplinesPreview from './components/DisciplinesPreview'
+import ContactCTA from './components/ContactCTA'
 
-function Home() {
-
-  useEffect(() => {
-    const components = import.meta.glob('../components/SplineBackground/SplineBackground.jsx');
-    components['../components/SplineBackground/SplineBackground.jsx']?.();
-
-    const splineComputer = import.meta.glob('../components/SplineComputer/SplineComputer.jsx');
-    splineComputer['../components/SplineComputer/SplineComputer.jsx']?.();
-  }, []);
+export default function Home() {
   return (
     <>
       <Hero />
-      <ShortAbout />
-      <ProjectBento />
-      <SkillCards />
-      <ContactForm />
+      <AboutPreview />
+      <FeaturedProjects />
+      <ExperiencePreview />
+      <DisciplinesPreview />
+      <Section title="Life beyond the screen">
+        <BeyondCode />
+      </Section>
+      <ContactCTA />
     </>
-  );
+  )
 }
-
-export default Home;

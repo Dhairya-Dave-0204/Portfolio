@@ -1,10 +1,13 @@
-import { BrowserRouter } from 'react-router-dom'
 import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { BrowserRouter } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
+import App from './App'
+import '@/styles/index.css'
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
-    <App />
+    <MotionConfig reducedMotion="user">
+      <App />
+    </MotionConfig>
   </BrowserRouter>,
 )

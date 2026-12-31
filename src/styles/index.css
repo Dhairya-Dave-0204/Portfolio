@@ -1,0 +1,91 @@
+@import "tailwindcss";
+:root {
+  --bg: #f5f4ef;
+  --alt: #ebeee6;
+  --ink: #202420;
+  --mute: #5f665e;
+  --acc: #526b45;
+  --line: #c8cec2;
+}
+[data-theme="dark"] {
+  --bg: #151815;
+  --alt: #252b24;
+  --ink: #f0f1ea;
+  --mute: #a0a89d;
+  --acc: #b1c99b;
+  --line: #485246;
+}
+@theme inline {
+  --color-bg: var(--bg);
+  --color-alt: var(--alt);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-acc: var(--acc);
+  --color-line: var(--line);
+  --font-sans: Inter, sans-serif;
+  --font-display: Manrope, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+@layer base {
+  body {
+    background: var(--bg);
+    color: var(--ink);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: Manrope, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+  h1 {
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 1;
+  }
+  h2 {
+    font-size: clamp(1.9rem, 4vw, 3.25rem);
+    line-height: 1.1;
+  }
+  h3 {
+    font-size: 1.6rem;
+  }
+  :focus-visible {
+    outline: 2px solid var(--acc);
+    outline-offset: 3px;
+  }
+}
+.wrap {
+  max-width: 80rem;
+  margin: auto;
+  padding-inline: clamp(1.25rem, 5vw, 4rem);
+}
+.link {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: var(--acc);
+  display: inline-block;
+  padding-block: 0.5rem;
+}
+.btn {
+  background: var(--acc);
+  color: var(--bg);
+  padding: 0.8rem 1.4rem;
+  display: inline-block;
+}
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: transparent;
+  padding: 0.75rem;
+}
+dialog {
+  margin: 10vh auto;
+  width: min(32rem, 92vw);
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+dialog::backdrop {
+  background: #0008;
+}
