@@ -1,26 +1,21 @@
-import PageHeader from '@/components/common/PageHeader'
-import InternalLink from '@/components/common/InternalLink'
-import ExternalLink from '@/components/common/ExternalLink'
-import { profile } from '@/data/profile'
+import PageHeader from "@/components/common/PageHeader";
+import InternalLink from "@/components/common/InternalLink";
+import { profile } from "@/data/profile";
+import ResumeActions from "./components/ResumeActions";
+import ResumePreview from "./components/ResumePreview";
+
 export default function Resume() {
   return (
     <>
       <PageHeader title="Resume">{profile.resumeSummary}</PageHeader>
       <div className="wrap pb-16">
-        <a className="btn mr-6" href={profile.resume} download>
-          Download PDF
-        </a>
-        <ExternalLink href={profile.resume}>Open PDF in new tab</ExternalLink>
-        <InternalLink to="/contact">Contact me</InternalLink>
-        <iframe
-          title="Resume preview"
-          src={profile.resume}
-          className="hidden md:block w-full h-[80vh] mt-6 border border-line"
-        />
-        <p className="md:hidden mt-4 text-mute">
-          On a phone, open the PDF in a new tab to read it.
-        </p>
+        <ResumeActions />
+        <ResumePreview />
+        <section className="mt-8 border-t border-line pt-6">
+          <h2 className="text-2xl">Want to discuss my experience?</h2>
+          <InternalLink to="/contact">Get in touch</InternalLink>
+        </section>
       </div>
     </>
-  )
+  );
 }

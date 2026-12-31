@@ -5,7 +5,7 @@ export const profile = {
   statement:
     "I build applications that bring together thoughtful interfaces, reliable backend systems and practical machine learning solutions.",
   resumeSummary:
-    "Full-stack web developer building applications with the MERN stack and machine learning solutions with Python.",
+    "A concise overview of my professional experience, technical skills, education and projects across full-stack development and artificial intelligence.",
   email: "dhairyadave.work@gmail.com",
   github: "https://github.com/Dhairya-Dave-0204",
   linkedin: "https://www.linkedin.com/in/davedhairya/",

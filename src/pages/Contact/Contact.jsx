@@ -1,36 +1,25 @@
-import { useState } from 'react'
-import PageHeader from '@/components/common/PageHeader'
-import Section from '@/components/common/Section'
-import ExternalLink from '@/components/common/ExternalLink'
-import { profile } from '@/data/profile'
-import ContactForm from './components/ContactForm'
+import PageHeader from "@/components/common/PageHeader";
+import ContactDetails from "./components/ContactDetails";
+import ContactForm from "./components/ContactForm";
 
 export default function Contact() {
-  const [copyStatus, setCopyStatus] = useState('')
-  const copyEmail = () =>
-    navigator.clipboard.writeText(profile.email).then(
-      () => setCopyStatus('Email copied.'),
-      () => setCopyStatus('Copy failed.'),
-    )
   return (
     <>
       <PageHeader title="Contact">
-        For opportunities, collaborations and technical conversations.
+        Have an opportunity, an interesting project or something worth
+        discussing? I'd love to hear from you. I'm open to conversations around
+        software development, machine learning, professional opportunities and
+        meaningful collaborations.
       </PageHeader>
-      <Section title="Send a message">
-        <ContactForm />
-      </Section>
-      <Section title="Elsewhere">
-        <a className="link mr-6" href={`mailto:${profile.email}`}>
-          {profile.email}
-        </a>
-        <button className="link mr-6" onClick={copyEmail}>
-          Copy email
-        </button>
-        <ExternalLink href={profile.github}>GitHub</ExternalLink>
-        <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink>
-        <p role="status">{copyStatus}</p>
-      </Section>
+      <div className="wrap grid gap-12 pb-16 lg:grid-cols-2">
+        <ContactDetails />
+        <section className="min-w-0" aria-labelledby="contact-form-title">
+          <h2 id="contact-form-title" className="mb-6">
+            Send a message.
+          </h2>
+          <ContactForm />
+        </section>
+      </div>
     </>
-  )
+  );
 }
