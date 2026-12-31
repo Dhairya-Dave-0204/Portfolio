@@ -1,6 +1,6 @@
-import Section from '@/components/common/Section'
-import InternalLink from '@/components/common/InternalLink'
-import { disciplines } from '@/data/skills'
+import Section from "@/components/common/Section";
+import InternalLink from "@/components/common/InternalLink";
+import { disciplines } from "@/data/skills";
 export default function DisciplinesPreview() {
   return (
     <Section title="Two disciplines">
@@ -12,7 +12,7 @@ export default function DisciplinesPreview() {
           </div>
         ))}
       </div>
-      <InternalLink to="/skills">All skills</InternalLink>
+      <InternalLink to="/skills">Explore all skills</InternalLink>
     </Section>
-  )
+  );
 }
