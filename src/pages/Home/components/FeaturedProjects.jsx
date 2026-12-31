@@ -5,7 +5,7 @@ import { getFeaturedProjects } from "@/data/projects";
 export default function FeaturedProjects() {
   return (
     <Section title="Selected work">
-      <ProjectList projects={getFeaturedProjects()} />
+      <ProjectList projects={getFeaturedProjects()} variant="featured" />
       <InternalLink to="/projects">Explore all projects</InternalLink>
     </Section>
   );
