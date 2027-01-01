@@ -17,6 +17,13 @@ export default function SkillsInPractice() {
               <InternalLink to={`/projects/${project.slug}`}>
                 {project.name}
               </InternalLink>
+              {project.related?.map(({ slug, name }) => (
+                <span key={slug}>
+                  {" "}
+                  &amp;{" "}
+                  <InternalLink to={`/projects/${slug}`}>{name}</InternalLink>
+                </span>
+              ))}
             </h3>
             <p className="mt-2">{project.description}</p>
             <p className="mt-3 text-sm text-mute">{project.technologies}</p>

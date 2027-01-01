@@ -20,6 +20,7 @@ export const experience = [
         name: "Human Resource Management System (HRMS)",
         description:
           "MERN-based organizational management system with secure authentication, permission-based access and modular employee functionality.",
+        to: "/projects/hrms",
       },
       {
         name: "AQI Smart Route Prediction",
@@ -36,6 +37,7 @@ export const experience = [
     technologies: [
       "Python",
       "Scikit-learn",
+      "XGBoost",
       "Pandas",
       "NumPy",
       "Matplotlib",

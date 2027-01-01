@@ -4,7 +4,7 @@ export const disciplines = [
     text: "Building complete web applications, from responsive interfaces and secure APIs to databases, authentication and maintainable backend systems.",
   },
   {
-    title: "Artificial Intelligence & ML",
+    title: "Artificial Intelligence & Machine Learning",
     text: "Turning data into practical solutions through exploratory analysis, model development, evaluation, optimization and application integration.",
   },
 ];
@@ -20,7 +20,7 @@ export const coreDisciplines = [
   },
   {
     id: "ai-ml",
-    title: "Artificial Intelligence & ML",
+    title: "Artificial Intelligence & Machine Learning",
     description:
       "Working with data, developing predictive models, evaluating performance and integrating machine learning into applications.",
     ecosystem: "Python · Scikit-learn",
@@ -57,8 +57,9 @@ export const fullStackSkills = [
       "REST APIs",
       "Middleware",
       "Prisma ORM",
+      "Spring Boot",
     ],
-    projects: "ExperiML · RateNRead · HRMS",
+    projects: "ExperiML · RateNRead · HRMS · CareConnect · Tickety",
   },
   {
     id: "databases",
@@ -73,7 +74,7 @@ export const fullStackSkills = [
       "Relational Modelling",
       "Schema Design",
     ],
-    projects: "RateNRead · ExperiML · HRMS",
+    projects: "RateNRead · ExperiML · HRMS · CareConnect",
   },
   {
     id: "auth",
@@ -92,9 +93,23 @@ export const fullStackSkills = [
   },
   {
     id: "integrations",
-    title: "Application integrations",
-    description: "Connecting applications with external services and APIs.",
-    technologies: ["Third-party APIs", "Razorpay Integration", "Google OAuth"],
+    title: "Application & payment integrations",
+    description:
+      "Connecting applications with external services, payment gateways and third-party APIs.",
+    technologies: ["Third-party APIs", "Razorpay", "Stripe"],
+    projects: "ImagiText · Bg Gone · Meal Matrix",
+  },
+  {
+    id: "blockchain",
+    title: "Applied blockchain integration",
+    description:
+      "Practical exposure to blockchain-based record management and ticket verification through collaborative prototypes.",
+    technologies: [
+      "Blockchain Fundamentals",
+      "MetaMask",
+      "Blockchain-based Verification",
+    ],
+    projects: "CareConnect · Tickety",
   },
 ];
 
@@ -175,6 +190,20 @@ export const machineLearningSkills = [
       "FastAPI",
     ],
   },
+  {
+    id: "ai-services",
+    title: "AI service integration",
+    description:
+      "Integrating existing AI services for conversational assistance, image generation and automated image processing.",
+    technologies: [
+      "Gemini API",
+      "Clipdrop API",
+      "AI-powered Chatbots",
+      "Text-to-Image Integration",
+      "Image Background Removal",
+    ],
+    projects: "CareConnect · ImagiText · Bg Gone",
+  },
 ];
 
 export const developerToolkit = [
@@ -211,7 +240,7 @@ export const skillsInPractice = [
     category: "Full-stack + Machine Learning",
     description:
       "Bringing software engineering and machine learning together through dataset management, experiment tracking, model artifacts and prediction workflows.",
-    technologies: "React · FastAPI · PostgreSQL · Python · Scikit-learn",
+    technologies: "React.js · FastAPI · PostgreSQL · Python · Scikit-learn",
   },
   {
     slug: "ratenread",
@@ -219,7 +248,7 @@ export const skillsInPractice = [
     category: "Full-stack development",
     description:
       "Building an end-to-end book discovery and tracking application with authentication, database management and interactive user interfaces.",
-    technologies: "React · Express · PostgreSQL · Passport.js",
+    technologies: "React.js · Express.js · PostgreSQL · Passport.js",
   },
   {
     slug: "hrms",
@@ -227,7 +256,7 @@ export const skillsInPractice = [
     category: "Software architecture & backend engineering",
     description:
       "Developing a modular organizational management system with secure authentication, authorization and employee workflows.",
-    technologies: "React · Node.js · MongoDB · JWT · RBAC",
+    technologies: "React.js · Node.js · MongoDB · JWT · RBAC",
   },
   {
     slug: "aqi",
@@ -236,5 +265,30 @@ export const skillsInPractice = [
     description:
       "Exploring air quality data, comparing regression models and optimizing predictions for pollution-aware route planning.",
     technologies: "Python · Pandas · Scikit-learn · XGBoost",
+  },
+  {
+    slug: "careconnect",
+    name: "CareConnect",
+    category: "AI integration & collaborative engineering",
+    description:
+      "Collaborating on a healthcare prototype combining application workflows, experimental machine learning, AI-assisted interaction and blockchain-based records.",
+    technologies: "Spring Boot · Python · Gemini API · MySQL",
+  },
+  {
+    slug: "imagitext",
+    name: "ImagiText",
+    related: [{ slug: "bggone", name: "Bg Gone" }],
+    category: "AI-powered SaaS development",
+    description:
+      "Integrating external image-processing services with authentication, credit-based usage and payment workflows.",
+    technologies: "React.js · Node.js · Clipdrop API · Razorpay",
+  },
+  {
+    slug: "tickety",
+    name: "Tickety",
+    category: "Applied blockchain integration",
+    description:
+      "Exploring blockchain-based ticket verification within a collaborative movie ticket booking prototype.",
+    technologies: "React.js · Spring Boot · MySQL · MetaMask",
   },
 ];

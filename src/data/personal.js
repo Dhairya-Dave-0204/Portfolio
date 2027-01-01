@@ -23,13 +23,13 @@ export const intro =
 export const philosophy = "Observe. Explore. Build.";
 export const photoSlots = [
   {
-    label: "Street",
+    label: "Street photography",
     title: "Everyday frames",
     caption: "Finding stories in ordinary moments.",
     className: "col-span-3 h-64",
   },
   {
-    label: "Landscape",
+    label: "Landscape photography",
     title: "Changing perspectives",
     caption: "Exploring places beyond the familiar.",
     className: "col-span-2 h-48 mt-16",

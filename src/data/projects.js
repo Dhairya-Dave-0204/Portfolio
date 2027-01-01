@@ -19,17 +19,17 @@ const projects = [
     featuredOrder: 1,
     visible: true,
     flagship: true,
-    architecture: ["React", "Express API", "FastAPI", "Scikit-learn"],
+    architecture: ["React.js", "Express API", "FastAPI", "Scikit-learn"],
     summary:
       "A full-stack platform that brings datasets, machine learning experiments, model artifacts and predictions into one structured workflow, bridging software engineering and practical machine learning.",
     technologies: [
-      "React",
+      "React.js",
       "Tailwind CSS",
       "Node.js",
       "Express.js",
       "FastAPI",
       "PostgreSQL",
-      "Prisma",
+      "Prisma ORM",
       "Python",
       "Scikit-learn",
     ],
@@ -41,10 +41,6 @@ const projects = [
       "Prediction workflows.",
       "Integration between full-stack and machine learning services.",
     ],
-    links: {
-      github: null,
-      live: null,
-    },
     links: {
       github: "https://github.com/Dhairya-Dave-0204/ExperiML",
       live: null,
@@ -65,7 +61,7 @@ const projects = [
     summary:
       "A full-stack book discovery and tracking application that helps readers organize their personal libraries, manage reading progress, and keep track of ratings and notes in one place.",
     technologies: [
-      "React",
+      "React.js",
       "Tailwind CSS",
       "Node.js",
       "Express.js",
@@ -77,7 +73,7 @@ const projects = [
       "Personalized library management.",
       "Reading progress, ratings and personal notes.",
       "Library filtering and sorting.",
-      "Local authentication and Google OAuth.",
+      "Local authentication and Google OAuth 2.0.",
       "Persistent session management using PostgreSQL.",
     ],
     links: {
@@ -101,7 +97,7 @@ const projects = [
     summary:
       "A modular MERN-based HR management system designed around a unified employee experience, secure authentication and role-based access, with an extensible architecture for organizational workflows.",
     technologies: [
-      "React",
+      "React.js",
       "Tailwind CSS",
       "Node.js",
       "Express.js",
@@ -114,8 +110,7 @@ const projects = [
       "Unified authentication across organizational roles.",
       "Access and refresh token management with rotation.",
       "Role-based and permission-based authorization.",
-      "Employee management workflows.",
-      "Attendance and daily work reporting modules.",
+      "Employee workflows under development.",
     ],
     links: {
       github: null,
@@ -124,13 +119,16 @@ const projects = [
     images: [],
     categories: ["Full-Stack"],
     type: "Professional team project",
+    plannedFeatures: [
+      "Attendance and daily work reporting modules as part of the evolving employee scope.",
+    ],
     tagline: "A modular foundation for modern workforce management.",
     flagship: false,
   },
   {
     slug: "careconnect",
     name: "CareConnect",
-    category: "Full-Stack + AI/ML + Blockchain",
+    category: "Full-Stack + AI/ML + AI Integration + Blockchain",
     categories: ["Full-Stack", "AI/ML", "AI Integration", "Blockchain"],
     type: "Hackathon team project",
     status: "Prototype",
@@ -139,11 +137,11 @@ const projects = [
     flagship: false,
     visible: true,
     tagline:
-      "Connecting healthcare management with intelligent assistance and secure records.",
+      "Connecting healthcare management with intelligent assistance and blockchain-based records.",
     summary:
       "An integrated healthcare management platform combining doctor appointment booking, hospital administration, AI-powered lung cancer assistance and blockchain-based patient record management. Developed collaboratively during the ODOOxCHARUSAT Hackathon, the platform explores how emerging technologies can support healthcare workflows.",
     technologies: [
-      "React",
+      "React.js",
       "Tailwind CSS",
       "Java",
       "Spring Boot",
@@ -185,7 +183,7 @@ const projects = [
     summary:
       "An AI-powered SaaS application that transforms text prompts into images through an intuitive interface, featuring a credit-based usage system and integrated payments for purchasing additional generation credits.",
     technologies: [
-      "React",
+      "React.js",
       "Node.js",
       "Express.js",
       "MongoDB",
@@ -221,7 +219,7 @@ const projects = [
     summary:
       "An AI-powered SaaS application that simplifies image background removal through an intuitive interface, combining automated image processing with a credit-based usage system and integrated payments.",
     technologies: [
-      "React",
+      "React.js",
       "Node.js",
       "Express.js",
       "MongoDB",
@@ -256,7 +254,7 @@ const projects = [
     tagline: "Connecting food discovery, ordering and restaurant management.",
     summary:
       "A full-stack food delivery application that connects customers with restaurant management through an integrated platform for menu browsing, cart management, online payments and order administration.",
-    technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe"],
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Stripe"],
     features: [
       "Food discovery and menu browsing.",
       "Shopping cart management.",
@@ -287,7 +285,7 @@ const projects = [
     summary:
       "A full-stack movie ticket booking platform that combines conventional online booking workflows with blockchain-based ticket verification. The application explores how decentralized verification can establish ticket authenticity and reduce the risk of ticket duplication and fraud.",
     technologies: [
-      "React",
+      "React.js",
       "Java",
       "Spring Boot",
       "MySQL",
@@ -335,7 +333,6 @@ const projects = [
       "Hyperparameter optimization.",
       "Data leakage prevention.",
       "Evaluation using MAE, MSE, RMSE and R².",
-      "Exploration of pollution-aware route recommendation.",
     ],
     links: {
       github: null,
@@ -344,6 +341,9 @@ const projects = [
     images: [],
     categories: ["AI/ML"],
     type: "Professional project",
+    plannedFeatures: [
+      "Explore pollution-aware route recommendation; an operational route system is not yet confirmed.",
+    ],
     tagline: "Exploring smarter routes through air quality intelligence.",
     flagship: false,
   },
