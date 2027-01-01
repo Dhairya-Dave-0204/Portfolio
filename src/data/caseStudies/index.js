@@ -4,5 +4,6 @@
 // layers: [{title, description, technologies: [string]}]}, workflows [{title, steps: [string]}],
 // decisions [{title, context, decision, rationale}], challenges [{title, problem, solution}],
 // methodology {description, steps: [string]}, outcomes, limitations, futureImprovements [string].
-const caseStudies = []
+import { experimlCaseStudy } from "./experiml"
+const caseStudies = [experimlCaseStudy]
 export const getCaseStudy = (slug) => caseStudies.find((study) => study.slug === slug)

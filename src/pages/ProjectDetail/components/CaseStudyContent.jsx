@@ -1,3 +1,4 @@
+import CaseStudyDiagram from './diagrams/CaseStudyDiagram'
 import CaseStudySection from './CaseStudySection'
 import TechnologyStack from './TechnologyStack'
 import ArchitectureOverview from './ArchitectureOverview'
@@ -16,8 +17,8 @@ export function buildSections(project, study) {
   if (has(study.technologyGroups)) add('technologies', 'Technology stack', <TechnologyStack groups={study.technologyGroups} />)
   else if (has(project.technologies)) add('technologies', 'Technology stack', <p>{project.technologies.join(' · ')}</p>)
   if (study.architecture?.description || has(study.architecture?.layers)) add('architecture', 'System architecture', <ArchitectureOverview architecture={study.architecture} />)
-  if (has(study.workflows)) add('workflows', 'Application workflows', <>{study.workflows.map(workflow => <div key={workflow.title} className="space-y-2"><h3 className="text-xl">{workflow.title}</h3><ol className="list-decimal pl-5 space-y-2">{workflow.steps.map((step, i) => <li key={i}>{step}</li>)}</ol></div>)}</>)
-  if (has(study.decisions)) add('decisions', 'Engineering decisions', <EngineeringNotes notes={study.decisions} />)
+  if (has(study.workflows)) add('workflows', 'Application workflows', <>{study.workflows.map(workflow => <div key={workflow.title} className="space-y-2"><h3 className="text-xl">{workflow.title}</h3><ol className="list-decimal pl-5 space-y-2">{workflow.steps.map((step, i) => <li key={i}>{step}</li>)}</ol></div>)}{study.diagrams?.workflows?.map(name => <CaseStudyDiagram key={name} name={name} />)}</>)
+  if (has(study.decisions)) add('decisions', 'Engineering decisions', <><EngineeringNotes notes={study.decisions} />{study.diagrams?.decisions?.map(name => <CaseStudyDiagram key={name} name={name} />)}</>)
   if (has(study.challenges)) add('challenges', 'Challenges & solutions', <EngineeringNotes notes={study.challenges} />)
   if (study.methodology?.description || has(study.methodology?.steps)) add('methodology', 'ML methodology', <>{study.methodology.description && <p>{study.methodology.description}</p>}{has(study.methodology.steps) && <List items={study.methodology.steps} />}</>)
   for (const [key, title] of [['outcomes','Outcomes'],['limitations','Limitations'],['futureImprovements','Future improvements']]) if (has(study[key])) add(key, title, <List items={study[key]} />)

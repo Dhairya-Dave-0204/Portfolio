@@ -21,7 +21,7 @@ const projects = [
     flagship: true,
     architecture: ["React.js", "Express API", "FastAPI", "Scikit-learn"],
     summary:
-      "A full-stack platform that brings datasets, machine learning experiments, model artifacts and predictions into one structured workflow, bridging software engineering and practical machine learning.",
+      "An experiment-centric machine learning workspace connecting datasets, experiment configurations, artifacts and prediction records, with a dedicated ML execution architecture.",
     technologies: [
       "React.js",
       "Tailwind CSS",
@@ -36,10 +36,10 @@ const projects = [
     features: [
       "Dataset management and organization.",
       "Machine learning experiment configuration and versioning.",
-      "Model training and performance evaluation.",
+      "Designed model training and performance evaluation workflows.",
       "Model artifact management.",
       "Prediction workflows.",
-      "Integration between full-stack and machine learning services.",
+      "Defined application and machine learning service boundaries.",
     ],
     links: {
       github: "https://github.com/Dhairya-Dave-0204/ExperiML",
@@ -48,7 +48,7 @@ const projects = [
     images: [],
     categories: ["Full-Stack", "AI/ML"],
     type: "Personal project",
-    tagline: "A unified platform for machine learning experimentation.",
+    tagline: "From datasets to decisions — a structured workspace for machine learning experimentation.",
   },
   {
     slug: "ratenread",
@@ -119,9 +119,7 @@ const projects = [
     images: [],
     categories: ["Full-Stack"],
     type: "Professional team project",
-    plannedFeatures: [
-      "Attendance and daily work reporting modules as part of the evolving employee scope.",
-    ],
+    plannedFeatures: ["Attendance and daily work reporting modules as part of the evolving employee scope."],
     tagline: "A modular foundation for modern workforce management.",
     flagship: false,
   },
@@ -333,6 +331,7 @@ const projects = [
       "Hyperparameter optimization.",
       "Data leakage prevention.",
       "Evaluation using MAE, MSE, RMSE and R².",
+
     ],
     links: {
       github: null,
@@ -341,9 +340,7 @@ const projects = [
     images: [],
     categories: ["AI/ML"],
     type: "Professional project",
-    plannedFeatures: [
-      "Explore pollution-aware route recommendation; an operational route system is not yet confirmed.",
-    ],
+    plannedFeatures: ["Explore pollution-aware route recommendation; an operational route system is not yet confirmed."],
     tagline: "Exploring smarter routes through air quality intelligence.",
     flagship: false,
   },

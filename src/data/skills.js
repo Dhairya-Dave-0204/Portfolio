@@ -94,21 +94,15 @@ export const fullStackSkills = [
   {
     id: "integrations",
     title: "Application & payment integrations",
-    description:
-      "Connecting applications with external services, payment gateways and third-party APIs.",
+    description: "Connecting applications with external services, payment gateways and third-party APIs.",
     technologies: ["Third-party APIs", "Razorpay", "Stripe"],
     projects: "ImagiText · Bg Gone · Meal Matrix",
   },
   {
     id: "blockchain",
     title: "Applied blockchain integration",
-    description:
-      "Practical exposure to blockchain-based record management and ticket verification through collaborative prototypes.",
-    technologies: [
-      "Blockchain Fundamentals",
-      "MetaMask",
-      "Blockchain-based Verification",
-    ],
+    description: "Practical exposure to blockchain-based record management and ticket verification through collaborative prototypes.",
+    technologies: ["Blockchain Fundamentals", "MetaMask", "Blockchain-based Verification"],
     projects: "CareConnect · Tickety",
   },
 ];
@@ -193,15 +187,8 @@ export const machineLearningSkills = [
   {
     id: "ai-services",
     title: "AI service integration",
-    description:
-      "Integrating existing AI services for conversational assistance, image generation and automated image processing.",
-    technologies: [
-      "Gemini API",
-      "Clipdrop API",
-      "AI-powered Chatbots",
-      "Text-to-Image Integration",
-      "Image Background Removal",
-    ],
+    description: "Integrating existing AI services for conversational assistance, image generation and automated image processing.",
+    technologies: ["Gemini API", "Clipdrop API", "AI-powered Chatbots", "Text-to-Image Integration", "Image Background Removal"],
     projects: "CareConnect · ImagiText · Bg Gone",
   },
 ];
@@ -267,28 +254,18 @@ export const skillsInPractice = [
     technologies: "Python · Pandas · Scikit-learn · XGBoost",
   },
   {
-    slug: "careconnect",
-    name: "CareConnect",
-    category: "AI integration & collaborative engineering",
-    description:
-      "Collaborating on a healthcare prototype combining application workflows, experimental machine learning, AI-assisted interaction and blockchain-based records.",
+    slug: "careconnect", name: "CareConnect", category: "AI integration & collaborative engineering",
+    description: "Collaborating on a healthcare prototype combining application workflows, experimental machine learning, AI-assisted interaction and blockchain-based records.",
     technologies: "Spring Boot · Python · Gemini API · MySQL",
   },
   {
-    slug: "imagitext",
-    name: "ImagiText",
-    related: [{ slug: "bggone", name: "Bg Gone" }],
-    category: "AI-powered SaaS development",
-    description:
-      "Integrating external image-processing services with authentication, credit-based usage and payment workflows.",
+    slug: "imagitext", name: "ImagiText", related: [{ slug: "bggone", name: "Bg Gone" }], category: "AI-powered SaaS development",
+    description: "Integrating external image-processing services with authentication, credit-based usage and payment workflows.",
     technologies: "React.js · Node.js · Clipdrop API · Razorpay",
   },
   {
-    slug: "tickety",
-    name: "Tickety",
-    category: "Applied blockchain integration",
-    description:
-      "Exploring blockchain-based ticket verification within a collaborative movie ticket booking prototype.",
+    slug: "tickety", name: "Tickety", category: "Applied blockchain integration",
+    description: "Exploring blockchain-based ticket verification within a collaborative movie ticket booking prototype.",
     technologies: "React.js · Spring Boot · MySQL · MetaMask",
   },
 ];
